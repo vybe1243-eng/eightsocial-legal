@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8 Social: குரோம்பேட்டை உள்ளூர் social app</title>
+<meta name="description" content="8 Social: உங்க ஊர் நபர்கள், கடைகள், பதிவுகள் ஒரே app-ல. Chromepet beta ஜனவரி 2027.">
+<meta name="color-scheme" content="dark">
+<style>
+:root{
+  --bg:#0a0b10; --panel:#141626; --line:#252842; --text:#f3f4fb; --muted:#9aa0bd;
+  --purple:#a855f7; --pink:#ec4899; --cyan:#22d3ee;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"Noto Sans Tamil","Nirmala UI",Latha,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  line-height:1.7;font-size:17px}
+a{color:var(--pink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+header.hero{padding:72px 0 56px;text-align:center}
+.logo{width:132px;height:132px;margin:0 auto 28px;border-radius:50%;padding:6px;
+  background:conic-gradient(from 200deg,var(--cyan),var(--purple),var(--pink),var(--cyan))}
+.logo span{display:flex;align-items:center;justify-content:center;width:100%;height:100%;
+  border-radius:50%;background:#0f1120;font-size:72px;font-weight:800;color:var(--purple);line-height:1}
+h1{margin:0;font-size:clamp(40px,9vw,60px);line-height:1.1;letter-spacing:-.01em}
+.tag{margin:10px 0 0;color:var(--muted);font-size:20px}
+.lead{margin:28px auto 0;max-width:34em;font-size:19px}
+.btn{display:inline-block;margin-top:30px;padding:15px 30px;border-radius:999px;background:var(--purple);
+  color:#fff;font-weight:700;text-decoration:none}
+.btn.alt{background:transparent;border:2px solid var(--purple);margin-left:8px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 6px;font-size:28px;line-height:1.3}
+.sub{margin:0 0 26px;color:var(--muted)}
+.list{display:grid;gap:0}
+.item{display:grid;grid-template-columns:150px 1fr;gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item b{color:var(--cyan)}
+.item p{margin:0}
+.shop{background:var(--panel);border-radius:22px;padding:30px 26px;border:1px solid var(--line)}
+.shop ul{margin:14px 0 0;padding-left:20px}
+.shop li{margin:6px 0}
+.note{color:var(--muted);font-size:15px;margin-top:18px}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;text-align:center}
+@media (max-width:560px){
+  header.hero{padding:52px 0 40px}
+  .item{grid-template-columns:1fr}
+  .btn.alt{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="logo" role="img" aria-label="8 Social logo"><span>8</span></div>
+    <h1>8 Social</h1>
+    <p class="tag">Drop your vibe. Catch the wave.</p>
+    <p class="lead">குரோம்பேட்டை சுற்றி உள்ளவர்களுக்கான உள்ளூர் social app. பேசுங்க, பகிருங்க, உங்க ஊர் கடைகளை ஒரே இடத்துல கண்டுபிடிங்க.</p>
+    <a class="btn" href="#join">Beta-ல சேருங்க</a>
+    <a class="btn alt" href="#shops">கடைக்காரர்களுக்கு</a>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>app-குள்ள என்ன இருக்கு</h2>
+      <p class="sub">தமிழ்ல பேசற இடம். உங்க ஊரை மையமா வச்சு.</p>
+      <div class="list">
+        <div class="item"><b>Kural</b><p>சின்ன பதிவுகள். மனசுல தோணறதை சொல்லுங்க, மத்தவங்க பதில் சொல்வாங்க.</p></div>
+        <div class="item"><b>Vibes</b><p>படம், வீடியோ பகிர்ந்துக்கலாம். பிடிச்ச நபர்களை follow பண்ணலாம்.</p></div>
+        <div class="item"><b>Discover</b><p>அருகில் உள்ள நபர்கள், கடைகள், பதிவுகளை தேடிப் பாருங்க.</p></div>
+        <div class="item"><b>Messages</b><p>நேரடியா பேசலாம், அழைக்கலாம். யார் உங்களுக்கு message அனுப்பலாம்னு நீங்களே தேர்வு பண்ணலாம்.</p></div>
+        <div class="item"><b>Vyro</b><p>app-குள்ள இருக்கற உதவியாளர். என்ன தேடணும்னு கேளுங்க.</p></div>
+        <div class="item"><b>பாதுகாப்பு</b><p>நம்பகமானவங்களோட 15 நிமிஷம் உங்க இடத்தை பகிரலாம். தேவையில்லாதவங்களை block பண்ணலாம்.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shops">
+    <div class="wrap">
+      <div class="shop">
+        <h2>உங்க கடையை 8 Social-ல சேருங்க</h2>
+        <p class="sub">உணவகம், cafe, salon, hotel, கடை, சேவைகள். எல்லாருக்கும் இடம் உண்டு.</p>
+        <ul>
+          <li>உங்க கடைக்கு தனி பக்கம்: சேவைகள், விலை, நேரம், முகவரி</li>
+          <li>வாடிக்கையாளர் ஒரே தட்டலில் வழி பார்க்கலாம், அழைக்கலாம்</li>
+          <li>சரிபார்க்கப்பட்ட tick மூலம் நம்பிக்கை</li>
+          <li>விளம்பரம் நாள் ₹45 முதல்</li>
+        </ul>
+        <a class="btn" href="#join">கடையை சேர்க்க தொடர்பு கொள்ளுங்க</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <h2>Chromepet beta: ஜனவரி 2027</h2>
+      <p class="sub">முதல் குழுவில் சேர விரும்பினா பதிவு பண்ணுங்க. Android phone வேணும்.</p>
+      <!-- When the Google Form is ready, replace the whole href below with the form link -->
+      <a class="btn" href="mailto:eightsocial.app@gmail.com?subject=8%20Social%20Beta%20signup&amp;body=Name%3A%0AArea%3A%0APhone%20model%3A%0AUser%20or%20shop%20owner%3A">Beta-க்கு பதிவு பண்ணுங்க</a>
+      <p class="note">
+        கேள்விகளுக்கு:
+        <a href="mailto:eightsocial.app@gmail.com">eightsocial.app@gmail.com</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>8 Social, குரோம்பேட்டை, சென்னை</p>
+    <p><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html">Terms of Service</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
